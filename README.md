@@ -1,4 +1,4 @@
-<img width="1062" height="542" alt="image" src="https://github.com/user-attachments/assets/e89b246e-6c4e-41ae-b76d-bd527eb4376f" /># 💫 About Me:
+💫 About Me:
 I am a frontend developer focused on building responsive and user-friendly web interfaces using HTML, CSS, JavaScript, React, and Tailwind CSS. I enjoy translating ideas into clean UI components, improving performance, and continuously strengthening my frontend fundamentals through real-world projects and consistent practice.
 
 
