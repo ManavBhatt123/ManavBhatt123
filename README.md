@@ -1,5 +1,14 @@
-💫 About Me:
-I am a frontend developer focused on building responsive and user-friendly web interfaces using HTML, CSS, JavaScript, React, and Tailwind CSS. I enjoy translating ideas into clean UI components, improving performance, and continuously strengthening my frontend fundamentals through real-world projects and consistent practice.
+Full-Stack Developer passionate about building **modern web applications**, creating intuitive user experiences, and developing scalable backend systems.
+
+I build end-to-end applications using **React, Next.js, Node.js, and Express.js**, work with **MongoDB** for database management, and use **Python** for programming and exploring new possibilities. I also explore **AI-powered development tools** and Chrome Extension development to build smarter, more useful applications.
+
+**What drives me:**
+
+- Building applications that solve real-world problems
+- Creating clean, responsive, and user-friendly interfaces
+- Developing secure and scalable backend architectures
+- Exploring AI integration and emerging technologies
+- Continuously learning and improving through hands-on projects
 
 
 ## 🌐 Socials:
