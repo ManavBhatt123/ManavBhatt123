@@ -17,11 +17,13 @@ Building meaningful applications, exploring new technologies, and learning by cr
 
 ## 🧑‍💻 About Me
 
-I'm an aspiring **Full-Stack Developer** passionate about building modern web applications, solving real-world problems, and exploring the possibilities of technology.
+I'm an aspiring **Full-Stack Developer** passionate about building modern web applications, solving real-world problems, and turning ideas into practical software solutions.
 
-I work across frontend and backend development, building applications with React, Next.js, Node.js, Express.js, and MongoDB.
+I work across frontend and backend development, using technologies such as **React, JavaScript, Node.js, Express.js, PostgreSQL, and MongoDB**. I enjoy building complete applications, from intuitive user interfaces to backend APIs and database systems.
 
-I'm also exploring AI-powered development, browser extensions, and new ways to make software more useful.
+I've built projects like **Relentra CRM**, a customer relationship management system, and **Flow Pen**, an interactive drawing and diagramming application.
+
+I'm also exploring **Generative AI, AI-powered applications, system design, and open-source development**, while continuously learning and improving my engineering skills.
 
 ---
 
