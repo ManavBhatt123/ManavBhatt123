@@ -23,12 +23,6 @@ I work across frontend and backend development, building applications with React
 
 I'm also exploring AI-powered development, browser extensions, and new ways to make software more useful.
 
-- 🔭 Currently working on **Relentra CRM**
-- 🌱 Learning **Next.js, Python & AI Integration**
-- 🧩 Exploring **Chrome Extension Development**
-- 💡 Interested in scalable applications and software architecture
-- 🎯 Goal: Build products that solve genuine problems
-
 ---
 
 ## ⚡ Tech Stack
