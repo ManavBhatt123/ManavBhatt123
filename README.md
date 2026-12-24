@@ -69,7 +69,20 @@ Enterprise-style Customer Relationship Management application.
 
 **Stack:** React • Tailwind CSS • Node.js • Express • MongoDB
 
-### 02. Upcoming Project
+### 02. Flow Pen
+
+Interactive Drawing & Diagramming Application.
+
+- Interactive canvas for drawing and creating diagrams
+- Freehand drawing, geometric shapes and text elements
+- Object selection, editing and customizable properties
+- Undo/redo, copy/paste and PNG export
+- Sketch Mode and Clean Mode
+- Clerk authentication and cloud-based board management with auto-save
+
+**Stack:** React • Tailwind CSS • Node.js • Express.js • PostgreSQL • Clerk • React Flow
+
+### 03. Upcoming Project
 AI-powered Chrome Extension
 
 Exploring browser productivity and AI-powered webpage summarization.
